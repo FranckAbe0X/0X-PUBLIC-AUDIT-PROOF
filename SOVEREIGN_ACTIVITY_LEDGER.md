@@ -1,0 +1,8 @@
+# 🛡️ UHG TECH LTD — 0X Ecosystem Public Engineering Ledger
+
+**Entity:** UHG TECH LTD (London, UK • Company No. `16933309` • D-U-N-S `234445938` • UK ICO `ZC151355`)  
+**Architecture Policy:** 100% of proprietary source code is air-gapped on our sovereign **0X Forge**. This public corporate ledger records real-time cryptographic activity proofs across our engineering teams (zero source code, zero filenames).
+
+| Timestamp (UTC) | Division | Engineer | Sprint Ticket(s) | Commits | HMAC-SHA256 Proof Seal |
+| :--- | :--- | :--- | :--- | :---: | :--- |
+| `2026-11-29 09:55:18 UTC` | `SOVEREIGN-CORE` | `Franck Abe` | `INFRA-15, OXID-6` | `1` | `sha256:c46c5c7ecaf181d5a85b7c50` |
